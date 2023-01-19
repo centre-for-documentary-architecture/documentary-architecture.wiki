@@ -1,1 +1,0 @@
-Click on one of the subpages on the right sidebar.
