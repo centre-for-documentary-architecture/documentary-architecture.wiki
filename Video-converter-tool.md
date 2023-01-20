@@ -1,4 +1,4 @@
-# Video converter tool
+# Installation
 
 https://gist.github.com/neopostmodern/2f1d2a9616cc6bbaa5d2bb81ebbf862e
 
@@ -26,6 +26,8 @@ Open this [Gist](https://gist.github.com/neopostmodern/2f1d2a9616cc6bbaa5d2bb81e
 
 Doubleclick on the file to run it. When you do so for the first time, a message will appear "cannot be opened because it is from an unidentified developer", preceed with "OK". Go to macOS System Preferences, Security. At the bottom you can choose "Open nevertheless". Another window will pop up "Do you really want to open this?", you choose "Open".
 
+# How to use
+
 5. Prepare your Video file
 
 The Original Video should have 1920x1080 resolution and relatively uncompressed quality.
@@ -52,6 +54,8 @@ The converter will create 7 versions of the video, always adding the height to t
 - {year}-{file-name}-720.webm
 
 These files can be uploaded to Kirby. The video-files *must* be named exactly in the proposed pattern (`...-{height}.{format}`) otherwise they won't be recognised.
+
+# Upload files
 
 If you upload the files directly via FTP:
 
