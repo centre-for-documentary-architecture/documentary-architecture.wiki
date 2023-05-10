@@ -1,3 +1,5 @@
+# Dates
+
 ## Single moments in time
 
 - Day: `YYYY-MM-DD`
@@ -14,6 +16,6 @@
 
 Time ranges will work both with whitespace and without `YYYY - YYYY` and `YYYY-YYYY`
 
-## Duration for audio or video
+# Duration for audio or video
 
 - `M:SS` or `MM:SS` or `MMM:SS`
