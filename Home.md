@@ -108,6 +108,7 @@ In every textbox, Tags can be used additionally to Markdown, to insert special f
 **Linked date**<br />
 `(date: 1990s)`<br />
 `(date: 1999)`<br />
+`(date: 1999-12)`<br />
 `(date: 1999-12-31)`
 
 **Link external website in new tab**<br />
@@ -120,22 +121,7 @@ In every textbox, Tags can be used additionally to Markdown, to insert special f
 
 The link text will be auto generated or can be specified using the `text:` attribute.
 
-**Insert image into text:**<br />
-`(image: archive/images/filename.jpg)`
-
 If you want to just link to the image instead of actually inserting it, use the `(link: )` tag above.
-
-**Linked source**<br />
-`(source: archive/sources/...)`
-*This works so far, but is planned to be extended with further functionality.* 
-
-**Linked location**<br />
-`(location: Location Title)`
-The location tag can have many optional attributes like
-`street`, `city`, `zip`, `country`, `lat`, `lon`, e.g:
-`(location: Tel Aviv country: IL)`
-`(location: Hidden Treasure lat: 32,83 lon: 12,87)`
-See above for country codes.
 
 ⚠️The dashes after the first bracket (`-`link: ) must be removed in order for the magic to happen, like `(link: ...`
 
