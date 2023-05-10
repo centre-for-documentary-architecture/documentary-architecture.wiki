@@ -71,20 +71,3 @@ When you edit an entity, a orange bar at the bottom of the page appears that rem
 
 **Errors or something feels strange**<br />
 Reloading the page often helps :) Or post it on Slack, if that doesn’t help.
-
-## Language, Naming and Formatting
-
-There are a lot of terms, to which apply formatting rules to make information more coherent and to simplify the way it can be found, queried and interlinked.
-
-**Language**<br />
-Use british english. Some basic information, including titles, can be translated to German.
-
-**Peoples’ names**<br />
-Firstname Familyname
-
-**Filenames**<br />
-{date}-{title-or-name}-{category-or-specification-or-number}.{ext}
-Filenames should not be very long, ond only consist of `a-z` `0-9` `-`.
-
-**Cities, Countries**<br />
-Whenever possible, use the english name of a city or country. To undoubtly specify a country, use `ISO 3166-1 alpha-2` language codes.
