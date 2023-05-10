@@ -82,15 +82,6 @@ Use british english. Some basic information, including titles, can be translated
 **Peoples’ names**<br />
 Firstname Familyname
 
-**Dates**<br />
-Day:     `YYYY-MM-DD`<br />
-Month:   `YYYY-MM`<br />
-Year:    `YYYY`
-
-Years:   `YYYY-YYYY`<br />
-Decade:  `YYY0s`<br />
-Decades: `YYY0s-YYY0s`
-
 **Filenames**<br />
 {date}-{title-or-name}-{category-or-specification-or-number}.{ext}
 Filenames should not be very long, ond only consist of `a-z` `0-9` `-`.
