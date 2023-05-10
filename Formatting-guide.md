@@ -1,3 +1,25 @@
+# Language
+
+Use British English.
+Optionally translate to German.
+
+# Typography
+
+- Quotes `»` `alt shift 2` `«` `alt 2`
+- Dash `–` `alt -`
+- New paragraph `enter`
+- New line feed `shift enter`
+
+# Filenames
+
+`{date}-{title-or-name}-{category-or-specification-or-number}.{ext}`
+
+Filenames should not be very long, ond only consist of `a-z` `0-9` `-`.
+
+# Peoples’ names
+
+Firstname Familyname
+
 # Date and Time
 
 ## Single moments in time
