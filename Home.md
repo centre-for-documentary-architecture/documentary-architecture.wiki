@@ -97,38 +97,3 @@ Filenames should not be very long, ond only consist of `a-z` `0-9` `-`.
 
 **Cities, Countries**<br />
 Whenever possible, use the english name of a city or country. To undoubtly specify a country, use `ISO 3166-1 alpha-2` language codes.
-
-## Kirbytags
-
-In every textbox, Tags can be used additionally to Markdown, to insert special features inside the text.
-
-**Linked keyword**<br />
-`(keyword: Key Word)`
-
-**Linked date**<br />
-`(date: 1990s)`<br />
-`(date: 1999)`<br />
-`(date: 1999-12)`<br />
-`(date: 1999-12-31)`
-
-**Link external website in new tab**<br />
-`(link: https://wikipedia.org)`<br />
-`(link: https://wikipedia.org text: Wiki)`
-
-**Link entity using signature**<br />
-`(link: path/entity-slug-or-filename)`<br />
-`(link: path/entity-slug-or-filename text: Titel)`
-
-The link text will be auto generated or can be specified using the `text:` attribute.
-
-If you want to just link to the image instead of actually inserting it, use the `(link: )` tag above.
-
-⚠️The dashes after the first bracket (`-`link: ) must be removed in order for the magic to happen, like `(link: ...`
-
-## Markdown
-
-In every textbox, Markdown syntax can be used to format text. Since the overall design of the website content shall not be controlled with crazy markdown usage, it is recommend to only use a limited range of features. Some of them are:
-
-**Italic:** `*asterisks*`
-
-(To be extended when needed.)
