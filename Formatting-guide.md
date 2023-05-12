@@ -5,7 +5,9 @@ Optionally translate to German.
 
 # Typography
 
-- Quotes `»` `alt shift 2` `«` `alt 2`
+- Quotes `»` `alt shift q` `«` `alt q`
+- Other quotes English (66) `“` `alt 2` (99) `”` `alt shift 2`
+- Other quotes German (99) `„` `alt shift w` (66) `“` `alt 2`
 - Dash `–` `alt -`
 - New paragraph `enter`
 - New line feed `shift enter`
